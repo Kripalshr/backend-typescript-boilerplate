@@ -1,0 +1,63 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumds.db
+desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Testing
+coverage/
+.nyc_output/
+
+# Prisma
+!/prisma/migrations/
+/src/generated/
+/prisma/*.db
+/prisma/*.db-journal
+
+# Documentation and temporary files
+.docusaurus/
+.cache/
+tmp/
+temp/
+
+# Misc
+.vercel
+.netlify
+.next/
+out/
+.env.example (don't ignore this, but ignore others)
+! .env.example
